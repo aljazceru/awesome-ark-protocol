@@ -35,6 +35,7 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 
 ### Explorers
 - [arkade-explorer](https://github.com/ArkLabsHQ/arkade-explorer)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-explorer.svg?style=social) - Arkade blockchain explorer by Ark Labs
+- [vtxo-explorer](https://github.com/bilthon/vtxo-explorer)![stars](https://img.shields.io/github/stars/bilthon/vtxo-explorer.svg?style=social) - Explorer for Arkade VTXOs that traces an outpoint's transaction DAG back to its onchain commitment
 
 ### Developer resources
 
@@ -99,6 +100,9 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [skills](https://github.com/arkade-os/skills)![stars](https://img.shields.io/github/stars/arkade-os/skills.svg?style=social) - Agent skills for Arkade contracts: write with arkadec, spend with the SDK, prove on regtest
 - [delegatee](https://github.com/arkade-os/delegatee)![stars](https://img.shields.io/github/stars/arkade-os/delegatee.svg?style=social) - Renews Arkade VTXOs and boards bitcoin deposits while the owner is offline
 - [shielded](https://github.com/arkade-os/shielded)![stars](https://img.shields.io/github/stars/arkade-os/shielded.svg?style=social) - Experimental shielded multi-asset Arkade protocol and local end-to-end proof of concept
+- [arkade-prediction](https://github.com/ArkLabsHQ/arkade-prediction)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-prediction.svg?style=social) - BTC-collateralized binary prediction markets on Arkade
+- [arkade-regtest](https://github.com/ArkLabsHQ/arkade-regtest)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-regtest.svg?style=social) - Reusable Docker Compose regtest stack for end-to-end testing on Arkade
+- [arkade-wallet-stack](https://github.com/ArkLabsHQ/arkade-wallet-stack)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-wallet-stack.svg?style=social) - Turnkey Docker Compose stack for wallet providers offering Arkade
 
 
 
