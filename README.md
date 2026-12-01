@@ -103,6 +103,8 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-prediction](https://github.com/ArkLabsHQ/arkade-prediction)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-prediction.svg?style=social) - BTC-collateralized binary prediction markets on Arkade
 - [arkade-regtest](https://github.com/ArkLabsHQ/arkade-regtest)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-regtest.svg?style=social) - Reusable Docker Compose regtest stack for end-to-end testing on Arkade
 - [arkade-wallet-stack](https://github.com/ArkLabsHQ/arkade-wallet-stack)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-wallet-stack.svg?style=social) - Turnkey Docker Compose stack for wallet providers offering Arkade
+- [arkade-escrow-covenant](https://github.com/ArkLabsHQ/arkade-escrow-covenant)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-escrow-covenant.svg?style=social) - Arkade escrow covenant for Mutinynet with complete, cancel, and unilateral exits.
+- [arkade-standing-match](https://github.com/ArkLabsHQ/arkade-standing-match)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-standing-match.svg?style=social) - MatchedSwap contract a matcher fulfills by spending two Arkade offers at once.
 
 
 
