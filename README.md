@@ -34,8 +34,8 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [bark-web-startos](https://github.com/Start9Labs/bark-web-startos) - StartOS package for the Bark web wallet, with a login gate and encrypted backup.
 - [bark-wallet-plugin](https://github.com/mvuk/bark-wallet-plugin) - Bark (Ark) wallet plugin for mesh-llm that pays and gets paid over Lightning via barkd.
 - [wavelength](https://github.com/lightninglabs/wavelength) - Lightning Labs daemon that boards into Ark, holds VTXOs, and swaps between Ark and Lightning.
-- [electrum-bark-plugin](https://github.com/pietrovalese/electrum-bark-plugin)![stars](https://img.shields.io/github/stars/pietrovalese/electrum-bark-plugin.svg?style=social) - Electrum Qt plugin that boards, pays, and offboards Ark funds through barkd on signet.
-- [arkade-wallet](https://github.com/inscrib3/arkade-wallet)![stars](https://img.shields.io/github/stars/inscrib3/arkade-wallet.svg?style=social) - Non-custodial browser extension and PWA for sending and receiving Bitcoin over Ark.
+- [electrum-bark-plugin](https://github.com/pietrovalese/electrum-bark-plugin) - Electrum Qt plugin that boards, pays, and offboards Ark funds through barkd on signet.
+- [arkade-wallet](https://github.com/inscrib3/arkade-wallet) - Non-custodial browser extension and PWA for sending and receiving Bitcoin over Ark.
 
 ### Explorers
 - [arkade-explorer](https://github.com/ArkLabsHQ/arkade-explorer)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-explorer.svg?style=social) - Arkade blockchain explorer by Ark Labs
@@ -66,7 +66,7 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [skill](https://github.com/arkade-os/skill)![stars](https://img.shields.io/github/stars/arkade-os/skill.svg?style=social) - Arkade skills for AI agent integration — send and receive Bitcoin over Arkade, Lightning Network, and swap for USDC/USDT
 - [asset-demos](https://github.com/arkade-os/asset-demos) - Demonstrates how to manage assets across the TS and Golang SDKs
 - [bark-bolt-ffi](https://github.com/smolcars/bark-bolt-ffi) - Swift and Kotlin bindings for the Bark wallet.
-- [cosigner](https://github.com/vtxos/cosigner)![stars](https://img.shields.io/github/stars/vtxos/cosigner.svg?style=social) - Wasm cosigner for Ark VTXO ceremonies, with Ark protocol crates and arkd protos.
+- [cosigner](https://github.com/vtxos/cosigner) - Wasm cosigner for Ark VTXO ceremonies, with Ark protocol crates and arkd protos.
 
 #### Faucets
 - [Arkade munitynet faucet](https://mutinynet.arkade.money/) - Faucet for mutinynet
