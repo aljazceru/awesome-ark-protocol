@@ -111,7 +111,7 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-escrow-covenant](https://github.com/ArkLabsHQ/arkade-escrow-covenant)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-escrow-covenant.svg?style=social) - Arkade escrow covenant for Mutinynet with complete, cancel, and unilateral exits.
 - [arkade-standing-match](https://github.com/ArkLabsHQ/arkade-standing-match)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-standing-match.svg?style=social) - MatchedSwap contract a matcher fulfills by spending two Arkade offers at once.
 - [arkzap-me](https://github.com/benthecarman/arkzap-me)![stars](https://img.shields.io/github/stars/benthecarman/arkzap-me.svg?style=social) - LNURL-pay server that maps Bark and Arkade addresses to Lightning addresses.
-- [sovereign](https://github.com/brg444/sovereign)![stars](https://img.shields.io/github/stars/brg444/sovereign.svg?style=social) - Non-custodial Bitcoin-collateralized structured options on Arkade
+- [sovereign](https://github.com/brg444/sovereign)![stars](https://img.shields.io/github/stars/brg444/sovereign.svg?style=social) - Non-custodial Bitcoin-collateralized structured options on Arkade.
 
 
 
