@@ -34,7 +34,6 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [bark-web-startos](https://github.com/Start9Labs/bark-web-startos) - StartOS package for the Bark web wallet, with a login gate and encrypted backup.
 - [bark-wallet-plugin](https://github.com/mvuk/bark-wallet-plugin) - Bark (Ark) wallet plugin for mesh-llm that pays and gets paid over Lightning via barkd.
 - [wavelength](https://github.com/lightninglabs/wavelength) - Lightning Labs daemon that boards into Ark, holds VTXOs, and swaps between Ark and Lightning.
-- [electrum-bark-plugin](https://github.com/pietrovalese/electrum-bark-plugin) - Electrum Qt plugin that boards, pays, and offboards Ark funds through barkd on signet.
 - [arkade-wallet](https://github.com/inscrib3/arkade-wallet) - Non-custodial browser extension and PWA for sending and receiving Bitcoin over Ark.
 
 ### Explorers
@@ -112,7 +111,7 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-escrow-covenant](https://github.com/ArkLabsHQ/arkade-escrow-covenant)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-escrow-covenant.svg?style=social) - Arkade escrow covenant for Mutinynet with complete, cancel, and unilateral exits.
 - [arkade-standing-match](https://github.com/ArkLabsHQ/arkade-standing-match)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-standing-match.svg?style=social) - MatchedSwap contract a matcher fulfills by spending two Arkade offers at once.
 - [arkzap-me](https://github.com/benthecarman/arkzap-me)![stars](https://img.shields.io/github/stars/benthecarman/arkzap-me.svg?style=social) - LNURL-pay server that maps Bark and Arkade addresses to Lightning addresses.
-- [sovereign](https://github.com/brg444/sovereign)![stars](https://img.shields.io/github/stars/brg444/sovereign.svg?style=social) - Non-custodial Bitcoin-collateralized structured options on Arkade.
+- [sovereign](https://github.com/brg444/sovereign)![stars](https://img.shields.io/github/stars/brg444/sovereign.svg?style=social) - Non-custodial Bitcoin-collateralized structured options on Arkade
 
 
 
