@@ -33,9 +33,11 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [Spendrr](https://github.com/spendrr/web) - Self-custodial browser wallet on Ark via the bark SDK.
 - [bark-web-startos](https://github.com/Start9Labs/bark-web-startos) - StartOS package for the Bark web wallet, with a login gate and encrypted backup.
 - [bark-wallet-plugin](https://github.com/mvuk/bark-wallet-plugin) - Bark (Ark) wallet plugin for mesh-llm that pays and gets paid over Lightning via barkd.
+- [wavelength](https://github.com/lightninglabs/wavelength) - Lightning Labs daemon that boards into Ark, holds VTXOs, and swaps between Ark and Lightning.
 
 ### Explorers
 - [arkade-explorer](https://github.com/ArkLabsHQ/arkade-explorer)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-explorer.svg?style=social) - Arkade blockchain explorer by Ark Labs
+- [rbitcoin-space](https://github.com/smolcars/rbitcoin-space)![stars](https://img.shields.io/github/stars/smolcars/rbitcoin-space.svg?style=social) - Block explorer pages for Bark and Arkade VTXOs with exit paths
 - [vtxo-explorer](https://github.com/bilthon/vtxo-explorer)![stars](https://img.shields.io/github/stars/bilthon/vtxo-explorer.svg?style=social) - Explorer for Arkade VTXOs that traces an outpoint's transaction DAG back to its onchain commitment
 
 ### Developer resources
@@ -106,6 +108,7 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-wallet-stack](https://github.com/ArkLabsHQ/arkade-wallet-stack)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-wallet-stack.svg?style=social) - Turnkey Docker Compose stack for wallet providers offering Arkade
 - [arkade-escrow-covenant](https://github.com/ArkLabsHQ/arkade-escrow-covenant)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-escrow-covenant.svg?style=social) - Arkade escrow covenant for Mutinynet with complete, cancel, and unilateral exits.
 - [arkade-standing-match](https://github.com/ArkLabsHQ/arkade-standing-match)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-standing-match.svg?style=social) - MatchedSwap contract a matcher fulfills by spending two Arkade offers at once.
+- [arkzap-me](https://github.com/benthecarman/arkzap-me)![stars](https://img.shields.io/github/stars/benthecarman/arkzap-me.svg?style=social) - LNURL-pay server that maps Bark and Arkade addresses to Lightning addresses.
 
 
 
