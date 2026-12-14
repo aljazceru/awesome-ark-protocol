@@ -26,6 +26,6 @@ A round requires user interaction and ends in an on-chain transaction that has t
 
 The trust assumption stated there is narrow. It relies on the sender and the Ark server not colluding to double-spend. A receiver can accept that and keep the out-of-round VTXO until it expires, or join the next round and refresh it into an in-round VTXO.
 
-Arkade, one implementation, describes a related exit in its own docs: the operator cosigns a spend only when the spend meets the output's conditions, and if the operator is unavailable the owner can still spend through the exit path every output keeps ([Arkade docs](https://docs.arkadeos.com/)). That is Arkade's wording for its outputs, not a second rule pasted over the protocol introduction.
+Arkade, one implementation, describes a related exit in its own docs: the operator cosigns a spend only when the spend meets the output's conditions, and if the operator is unavailable the owner can still spend through the exit path every output keeps ([Arkade docs](https://docs.arkadeos.com/)).
 
 The short definition is [Ark Protocol](/ark-protocol/). Implementations and wallets are on the [directory](/).

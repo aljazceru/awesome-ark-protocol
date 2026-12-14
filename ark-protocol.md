@@ -16,7 +16,7 @@ The same introduction compares Ark with Lightning and says the designs have litt
 
 ## Two implementations
 
-The introduction lists two implementations in development: [Second](https://second.tech/) and [Arkade](https://arkadeos.com/). Arkade's docs say every Arkade transaction is a Bitcoin transaction, that Arkade adds no extra chain and no native token, and that every output keeps an exit path if the operator is unavailable ([Arkade docs](https://docs.arkadeos.com/)). Those sentences describe Arkade. They are not a second definition of the protocol.
+The introduction lists two implementations in development: [Second](https://second.tech/) and [Arkade](https://arkadeos.com/). Arkade's docs say every Arkade transaction is a Bitcoin transaction, that Arkade adds no extra chain and no native token, and that every output keeps an exit path if the operator is unavailable ([Arkade docs](https://docs.arkadeos.com/)).
 
 ## Where the shares go
 
