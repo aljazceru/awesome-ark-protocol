@@ -8,6 +8,8 @@ Ark is a scaling solution for Bitcoin that involves moving transactions off-chai
 
 Ark is a Bitcoin layer-2 that batches many off-chain transactions into a single on-chain settlement. Users don't open channels (unlike Lightning) — they participate in shared "batch transactions" signed by an Ark operator, get instant confirmation off-chain, and exit unilaterally if the operator disappears. It's UTXO-shaped, which means it composes with Bitcoin tooling more naturally than account-based L2s.
 
+Two longer notes on this site: [Ark Protocol](/ark-protocol/) and [How the Ark Protocol Works](/how-the-ark-protocol-works/).
+
 ## Where to start
 
 Start with [Arkade](https://arkadeos.com/) for the high-level framing, then [the Ark protocol intro on ark-protocol.org](https://ark-protocol.org/) (maintained by Steven Roose) for the technical specification. The [Second protocol docs](https://docs.second.tech/protocol/intro/) give an implementation perspective.
