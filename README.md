@@ -133,6 +133,7 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [Scaling Bitcoin to 2050 w/ Shinobi, Marco Argentieri, Simanta Gautam & Alex Bosworth](https://www.youtube.com/watch?v=IPmjIg7IaR8)
 - [Transforming Bitcoin: Marco Agentieri’s Vision with Ark Labs](https://www.youtube.com/watch?v=GrvsENa9Zm4)
 - [Ark explained in under 14 minutes](https://youtu.be/WvwmLv0SgAc?si=Nc0yo79MD-BJPhAZ)
+- [Ark in 45 seconds](https://pennyops.github.io/explainers/ark/) - Short animated explainer of VTXOs, rounds, expiry/refresh and exits, with sources
 
 ### Communites
 - [Telegram community](https://t.me/ark_bitcoin) - Ark protocol Telegram community
