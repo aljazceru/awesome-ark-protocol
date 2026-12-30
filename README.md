@@ -114,6 +114,10 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-standing-match](https://github.com/ArkLabsHQ/arkade-standing-match)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-standing-match.svg?style=social) - MatchedSwap contract a matcher fulfills by spending two Arkade offers at once.
 - [arkzap-me](https://github.com/benthecarman/arkzap-me)![stars](https://img.shields.io/github/stars/benthecarman/arkzap-me.svg?style=social) - LNURL-pay server that maps Bark and Arkade addresses to Lightning addresses.
 - [sovereign](https://github.com/brg444/sovereign)![stars](https://img.shields.io/github/stars/brg444/sovereign.svg?style=social) - Non-custodial Bitcoin-collateralized structured options on Arkade.
+- [easy-bitcoin-payments](https://github.com/reya01/easy_bitcoin_payments)![stars](https://img.shields.io/github/stars/reya01/easy_bitcoin_payments.svg?style=social) - Self-hosted WooCommerce checkout that sweeps Ark and Lightning payments to the merchant wallet.
+- [Arket](https://github.com/KamotoNoah/Arket)![stars](https://img.shields.io/github/stars/KamotoNoah/Arket.svg?style=social) - Non-custodial P2P bitcoin market with 2-of-3 Arkade escrow and a Nostr trade client.
+- [BFire](https://github.com/Jestopher-BTC/bfire)![stars](https://img.shields.io/github/stars/Jestopher-BTC/bfire.svg?style=social) - Nostr and Arkade app for in-person trades settled in a 2-of-2 escrow and paid by Lightning.
+- [CanoArk](https://github.com/Delgado74/canoark)![stars](https://img.shields.io/github/stars/Delgado74/canoark.svg?style=social) - Android Arkade wallet on the TypeScript SDK, with assets, bearer vouchers, and signed mainnet builds.
 
 
 
