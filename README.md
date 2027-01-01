@@ -12,18 +12,18 @@ Two longer notes on this site: [Ark Protocol](/ark-protocol/) and [How the Ark P
 
 ## Where to start
 
-Start with [Arkade](https://arkadeos.com/) for the high-level framing, then [the Ark protocol intro on ark-protocol.org](https://ark-protocol.org/) (maintained by Steven Roose) for the technical specification. The [Second protocol docs](https://docs.second.tech/protocol/intro/) give an implementation perspective.
+Start with [Arkade](https://arkadeos.com/) for the high-level framing, then [the Ark protocol intro on ark-protocol.org](https://ark-protocol.org/) (maintained by Steven Roose) for the technical specification. The [Second protocol docs](https://second.tech/docs/learn/intro) give an implementation perspective.
 
 This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), wallets, and developer tools.
 
 ### Protocol
 - [Arkade](https://arkadeos.com/) - Arkade, A Virtual Execution Layer for Bitcoin-Native Applications by [Ark Labs](https://arklabs.xyz)
 - [Ark protocol](https://ark-protocol.org/) - Introduction to Ark maintained by [Steven Roose](https://github.com/stevenroose)
-- [Ark protocol intro](https://docs.second.tech/protocol/intro/) - Intro to the Ark protocol by [Second](https://second.tech)
+- [Ark protocol intro](https://second.tech/docs/learn/intro) - Intro to the Ark protocol by [Second](https://second.tech)
 
 
 ### Implementations
-- [Arkade](https://docs.arkadeos.com/) - An Operating System For Programmable Money by [Ark Labs](https://arklabs.xyz)
+- [Arkade](https://docs.arkadeos.com/learn) - An Operating System For Programmable Money by [Ark Labs](https://arklabs.xyz)
 - [bark](https://gitlab.com/ark-bitcoin/bark) - A Rust implementation of the Ark protocol by [Second](https://second.tech)
 
 ### Wallets
@@ -37,6 +37,27 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [bark-wallet-plugin](https://github.com/mvuk/bark-wallet-plugin) - Bark (Ark) wallet plugin for mesh-llm that pays and gets paid over Lightning via barkd.
 - [wavelength](https://github.com/lightninglabs/wavelength) - Lightning Labs daemon that boards into Ark, holds VTXOs, and swaps between Ark and Lightning.
 - [arkade-wallet](https://github.com/inscrib3/arkade-wallet) - Non-custodial browser extension and PWA for sending and receiving Bitcoin over Ark.
+- [tender](https://github.com/tajava2006/tender) - Ark wallet focused on usable unilateral exit
+- [caskade](https://github.com/andunieee/caskade) - Arkade wallet with native Cassis integration for desktop and Android
+- [VTXO Wallet](https://github.com/vtxos/wallet) - VTXO's self-custodial wallet for Ark VTXOs
+- [avark](https://github.com/Jeezman/avark) - Self-custody Bitcoin wallet built on Arkade
+- [trixie-wallet](https://github.com/pietro909/trixie-wallet) - Arkade wallet on Expo (React Native)
+- [Byzantium wallet](https://github.com/IsaqueFranklin/Byzantium-wallet-web) - Ark web wallet powered by Arkade
+- [golem](https://github.com/ryanthegentry/golem) - Agent-managed self-custodial Bitcoin wallet on the Ark protocol
+- [simplestwallet](https://github.com/louisinger/simplestwallet) - Arkade wallet without an SDK or PSBTs: one key, CSFS-authorized spends run by the executor
+- [arkade-wallet-extension](https://github.com/bilthon/arkade-wallet-extension) - Arkade Bitcoin wallet browser extension with a provider interface for dapps
+- [Noah](https://github.com/smolcars/noah) - Open-source Noah mobile Ark wallet (iOS and Android) by smolcars
+- [Rebel](https://github.com/benthecarman/rebel-wallet) - Native iOS wallet combining Ark (Bark), Lightning and Nostr
+- [Cypher Box](https://github.com/CypherBoxLLC/Cypher-Box) - Progressive mobile wallet with a Bark-powered Ark vault alongside Lightning accounts and cold storage
+- [Satsigner](https://github.com/satsigner/satsigner) - Mobile Bitcoin signer with Ark accounts via Bark React Native bindings
+- [Ibis Wallet](https://github.com/aeonBTC/IbisWallet) - Android self-custody wallet with Ark VTXO management, boarding and unilateral exits via Bark
+- [bark-web](https://gitlab.com/ark-bitcoin/bark-web) - Second's web-based GUI for managing Bark wallets
+- [Bark Wallet](https://second.tech/docs/bark-wallet) - Second's reference Bark wallet app for Umbrel, Start9, Docker and the browser
+- [Bark Kitchen Sink (iOS)](https://github.com/crukundo/bark-swift-kitchensink) - SwiftUI sample app exercising Ark wallets, VTXOs and Lightning-over-Ark via the Bark Swift bindings
+- [ARKive Wallet](https://github.com/pingu-73/ARKive-Wallet) - Hybrid Bitcoin wallet for on-chain and off-chain Ark transactions
+- [jabo](https://github.com/Schellbach/jabo) - Ark Bitcoin wallet
+- [KaleidoSwap Extension](https://github.com/kaleidoswap/web-extension) - Multi-protocol Bitcoin browser wallet extension supporting RGB, Spark, Arkade and Liquid
+- [Zappin](https://zappin.online) - Map-based social app from Japan with tipping from a self-custodial Ark wallet
 
 ### Explorers
 - [arkade-explorer](https://github.com/ArkLabsHQ/arkade-explorer)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-explorer.svg?style=social) - Arkade blockchain explorer by Ark Labs
@@ -46,9 +67,12 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 ### Developer resources
 
 #### Documentation
-- [Getting started with Arkade](https://docs.arkadeos.com) - Ark Labs' how-to for developers
-- [Getting started with bark](https://docs.second.tech/getting-started/introduction/) - Second's how-to for developers
+- [Getting started with Arkade](https://docs.arkadeos.com/learn) - Ark Labs' how-to for developers
+- [Getting started with bark](https://second.tech/docs/getting-started/bark-cli) - Second's how-to for developers
 - [docs-assets](https://github.com/arkade-os/docs-assets) - Static HTML assets for Arkade docs
+- [Built with Bark](https://second.tech/docs/built-with-bark) - Second's showcase of apps shipping bitcoin payments on Bark
+- [Bark SDK](https://second.tech/docs/bark-sdk) - Bark SDK guides for Rust, Swift, Kotlin, Dart, Go, React Native and Web
+- [Barkd](https://second.tech/docs/barkd) - Running and integrating the Bark wallet daemon REST API
 
 #### SDKs & Libraries
 - [ark-ts](https://github.com/arkade-os/ts-sdk) - Arkade TypeScript SDK by Ark Labs
@@ -59,15 +83,26 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-compiler](https://github.com/arkade-os/compiler) - High-level language compiler for Arkade Script - write Bitcoin smart contracts in a structured, Ivy-like syntax
 - [arke](https://github.com/GBKS/arke) - macOS wallet prototype for interacting with Ark protocol (second.tech implementation) 
 - [bark-wallet](https://docs.rs/bark-wallet/latest/bark/) - bark Rust API reference by Second
-- [boltz-swap](https://github.com/arkade-os/boltz-swap) - lightning swaps with boltz for Arkade
 - [libvpack-rs](https://github.com/jgmcalpine/libvpack-rs) - Universal verifier and 'life raft' for the VTXO (Virtual UTXO) primitive - independent auditability and sovereign recovery across Ark-like implementations
-- [ark-tx-builder](https://github.com/SashaZezulinsky/ark-tx-builder) - Deterministic Bitcoin transaction builders for the Ark protocol
-- [arkade-wdk](https://github.com/ArkLabsHQ/arkade-wdk)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-wdk.svg?style=social) - WDK-compatible Bitcoin wallet manager built on Arkade SDK with optional Lightning support via boltz-swap
+- [ark-tx-builder](https://github.com/OleksandrZeziulinskyi/ark-tx-builder) - Deterministic Bitcoin transaction builders for the Ark protocol
+- [arkade-wdk](https://github.com/arkade-os/arkade-wdk)![stars](https://img.shields.io/github/stars/arkade-os/arkade-wdk.svg?style=social) - WDK-compatible Bitcoin wallet manager built on Arkade SDK with optional Lightning support via boltz-swap
 - [arkade-kotlin](https://github.com/shubertm/arkade-kotlin)![stars](https://img.shields.io/github/stars/shubertm/arkade-kotlin.svg?style=social) - Native Android SDK for Arkade
-- [skill](https://github.com/arkade-os/skill)![stars](https://img.shields.io/github/stars/arkade-os/skill.svg?style=social) - Arkade skills for AI agent integration — send and receive Bitcoin over Arkade, Lightning Network, and swap for USDC/USDT
-- [asset-demos](https://github.com/arkade-os/asset-demos) - Demonstrates how to manage assets across the TS and Golang SDKs
+- [demos](https://github.com/arkade-os/demos) - Self-contained SDK demos for Arkade, a modern toolkit for building Bitcoin software.
 - [bark-bolt-ffi](https://github.com/smolcars/bark-bolt-ffi) - Swift and Kotlin bindings for the Bark wallet.
 - [cosigner](https://github.com/vtxos/cosigner) - Wasm cosigner for Ark VTXO ceremonies, with Ark protocol crates and arkd protos.
+- [bark-ffi-bindings](https://gitlab.com/ark-bitcoin/bark-ffi-bindings) - Language bindings for the Bark SDK: Dart, Go, Kotlin, React Native, Swift and Wasm
+- [barkd-clients](https://gitlab.com/ark-bitcoin/barkd-clients) - REST API clients for Barkd in TypeScript, .NET and Python, generated from its OpenAPI spec
+- [cosignerd](https://gitlab.com/ark-bitcoin/cosignerd) - Cosigner for Ark rounds and covenant emulation by Second
+- [intent-solver](https://github.com/arkade-os/intent-solver) - Solver for Arkade Assets, Lightning and EVM chain intents
+- [solver-registry](https://github.com/arkade-os/solver-registry) - Registry of solvers for Arkade intents
+- [arkive-sdk](https://github.com/pingu-73/arkive-sdk) - Rust SDK for Bitcoin and Ark protocol applications
+- [wallet-engine](https://github.com/kaleidoswap/wallet-engine) - Headless multi-protocol Bitcoin L2 wallet engine with an Ark adapter
+- [arkade-derivatives](https://github.com/brg444/arkade-derivatives) - Library of Bitcoin-settled options and tokenized derivative series in native Arkade Script
+- [frame-advance](https://github.com/d4rp4t/frame-advance) - Debugger for Arkade Script
+- [nark-sample-wallet](https://github.com/pietro909/nark-sample-wallet) - Minimal end-to-end Arkade wallet built on the NArk .NET SDK
+- [ark-flutter-example](https://github.com/ArkLabsHQ/ark-flutter-example) - Flutter example app for Arkade by Ark Labs
+- [electrum-bark-plugin](https://github.com/pietrovalese/electrum-bark-plugin) - Electrum Qt plugin integrating Ark through barkd
+- [electrum-ark-plugin](https://github.com/rdymac/electrum-ark-plugin) - Standalone Electrum plugin for Ark payments via an Arkade operator
 
 #### Faucets
 - [Arkade munitynet faucet](https://mutinynet.arkade.money/) - Faucet for mutinynet
@@ -84,28 +119,23 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [Arkade Wallet](https://github.com/arkade-os/wallet) - Open-source, self-custodial Bitcoin PWA with native Ark protocol and VTXOs by Ark Labs
 - [arkade-escrow](https://github.com/ArkLabsHQ/arkade-escrow) - Escrow contract demo showcasing trustless escrow functionality on Arkade
 - [arkash](https://github.com/supertestnet/arkash) - Supertestnet's ecash like implementation of Ark
-- [ark-escrow](https://github.com/lendasat/ark-escrow) - 2-of-3 Bitcoin escrow contracts on Arkade
+- [ark-escrow](https://github.com/satoraHQ/arkade-lightning-2of3-escrow) - 2-of-3 Bitcoin escrow contracts on Arkade
 - [ArkAdmin](https://github.com/jgmcalpine/ArkAdmin) - Control plane and dashboard for the Bark Bitcoin Wallet Daemon
 - [Ark Explorer](https://github.com/blockonomics/arkexplorer) - Explorer and statistics for the Ark protocol by Blockonomics
-- [btcpay-arkade](https://github.com/ArkLabsHQ/btcpay-arkade) - BTCPayServer integration for accepting Ark payments
-- [banco](https://github.com/arkade-os/banco) - Non interactive swaps powered by Arkade Script
 - [insurance-arkade](https://github.com/tiero/insurance-arkade) - Insurance contracts built on Arkade
 - [ln-escrow-ark](https://github.com/Antisys/ln-escrow-ark) - Non-custodial Lightning escrow powered by Ark Protocol
 - [dark](https://github.com/lobbyclawy/dark) - Rust implementation of arkd (Ark protocol server)
 - [Byte store](https://signet.2nd.dev/store) - Mock online store for testing Ark payments on signet
 - [coinflip](https://coinflip.casino/) - Coinflip game implemented with Ark
-- [fulmine](https://github.com/ArkLabsHQ/fulmine) - Bitcoin wallet daemon that enables swap providers and payment hubs to optimize Lightning Network channel liquidity while minimizing on-chain fees 
 - [Noah wallet](https://alpha.noahwallet.io) - Mobile-native bitcoin wallet built on Ark
-- [NArk](https://github.com/ArkLabsHQ/NArk) - Ark payment functionality with BTCPayServer
-- [snap](https://github.com/arkade-os/snap) - Metamask Snap that brings Bitcoin, Lightning and Arkade to your browser
+- [snap](https://github.com/arkade-os/packages/tree/master/packages/snap) - Metamask Snap that brings Bitcoin, Lightning and Arkade to your browser
 - [LendaSat](https://lendasat.com) - Bitcoin-backed lending on Arkade (For now only accessible via [arkade.money](https://arkade.money/))
 - [LendaSwap](https://swap.lendasat.com) - Cross-chain Atomic Swaps powered by Arkade.
-- [taproot-assets-in-ark](https://github.com/ArkLabsHQ/taproot-assets-in-ark)![stars](https://img.shields.io/github/stars/ArkLabsHQ/taproot-assets-in-ark.svg?style=social) - Research and integration of Taproot Assets (Taro) into the Ark protocol
 - [emulator](https://github.com/arkade-os/emulator)![stars](https://img.shields.io/github/stars/arkade-os/emulator.svg?style=social) - Introspection is all you need 
 - [arkade-unilateral-exit](https://github.com/arkade-os/arkade-unilateral-exit)![stars](https://img.shields.io/github/stars/arkade-os/arkade-unilateral-exit.svg?style=social) - Keyless web executor for Arkade unilateral exit packages 
 - [ark-expert](https://github.com/TheBitcoinBreakdown-95/ark-expert)![stars](https://img.shields.io/github/stars/TheBitcoinBreakdown-95/ark-expert.svg?style=social) - Claude Code command for answering Ark protocol questions from the public arklabs and second-tech source repos
 - [skills](https://github.com/arkade-os/skills)![stars](https://img.shields.io/github/stars/arkade-os/skills.svg?style=social) - Agent skills for Arkade contracts: write with arkadec, spend with the SDK, prove on regtest
-- [delegatee](https://github.com/arkade-os/delegatee)![stars](https://img.shields.io/github/stars/arkade-os/delegatee.svg?style=social) - Renews Arkade VTXOs and boards bitcoin deposits while the owner is offline
+- [executor](https://github.com/arkade-os/executor)![stars](https://img.shields.io/github/stars/arkade-os/executor.svg?style=social) - Renews Arkade VTXOs and boards bitcoin deposits while the owner is offline
 - [shielded](https://github.com/arkade-os/shielded)![stars](https://img.shields.io/github/stars/arkade-os/shielded.svg?style=social) - Experimental shielded multi-asset Arkade protocol and local end-to-end proof of concept
 - [arkade-prediction](https://github.com/ArkLabsHQ/arkade-prediction)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-prediction.svg?style=social) - BTC-collateralized binary prediction markets on Arkade
 - [arkade-regtest](https://github.com/ArkLabsHQ/arkade-regtest)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-regtest.svg?style=social) - Reusable Docker Compose regtest stack for end-to-end testing on Arkade
@@ -118,26 +148,53 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [Arket](https://github.com/KamotoNoah/Arket)![stars](https://img.shields.io/github/stars/KamotoNoah/Arket.svg?style=social) - Non-custodial P2P bitcoin market with 2-of-3 Arkade escrow and a Nostr trade client.
 - [BFire](https://github.com/Jestopher-BTC/bfire)![stars](https://img.shields.io/github/stars/Jestopher-BTC/bfire.svg?style=social) - Nostr and Arkade app for in-person trades settled in a 2-of-2 escrow and paid by Lightning.
 - [CanoArk](https://github.com/Delgado74/canoark)![stars](https://img.shields.io/github/stars/Delgado74/canoark.svg?style=social) - Android Arkade wallet on the TypeScript SDK, with assets, bearer vouchers, and signed mainnet builds.
+- [bark-btcpay](https://gitlab.com/ark-bitcoin/bark-btcpay) - BTCPay Server plugin for accepting Lightning and Ark payments through Bark ([docs](https://second.tech/docs/btcpay))
+- [Bark Pay](https://second.tech/docs/bark-pay) - Self-hosted payment processor with a charges API, webhooks and hosted checkout for Lightning, Ark and on-chain
+- [Swaptopia](https://labs.second.tech/swaptopia/) - Self-custodial browser app by Second for swapping between on-chain bitcoin and Lightning ([docs](https://second.tech/docs/swaptopia))
+- [qpayd](https://github.com/earonesty/qpayd)![stars](https://img.shields.io/github/stars/earonesty/qpayd.svg?style=social) - Small self-hosted Bitcoin and Lightning payment daemon with a barkd backend
+- [ArkAPI](https://arkapi.dev) - Pay-per-call API gateway for agents and developers, funded with bitcoin over Ark ([source](https://github.com/PiHiker/arkapi))
+- [AuthenticDoc](https://authenticdoc.online) - Document signing over Nostr with a Bark-powered Lightning checkout
+- [arkade-collect](https://github.com/Kukks/arkade-collect)![stars](https://img.shields.io/github/stars/Kukks/arkade-collect.svg?style=social) - Payment links, receipt scanning and shared bills with Arkade Connect and Nostr ([app](https://kukks.github.io/arkade-collect/))
+- [Arkade Heroes](https://github.com/Kukks/Arkade-Heroes)![stars](https://img.shields.io/github/stars/Kukks/Arkade-Heroes.svg?style=social) - Collectible-hero game where each hero is an Arkade asset governed by Arkade Script contracts
+- [arkade-multicurve](https://github.com/Kukks/arkade-multicurve)![stars](https://img.shields.io/github/stars/Kukks/arkade-multicurve.svg?style=social) - Mutinynet demo of Arkade Script checkSigFromStack verifying Schnorr, ECDSA secp256k1 and P-256 keys in one contract ([demo](https://kukks.github.io/arkade-multicurve/))
+- [future](https://github.com/louisinger/future)![stars](https://img.shields.io/github/stars/louisinger/future.svg?style=social) - Leveraged BTC/USD futures on Arkade with no backend, using Arkade Script contracts and signed prices
+- [options-pool](https://github.com/brg444/options-pool)![stars](https://img.shields.io/github/stars/brg444/options-pool.svg?style=social) - UTXO-native pooled Bitcoin-settled options on Arkade (OptionShard)
+- [shrincs-escrow](https://github.com/brg444/shrincs-escrow)![stars](https://img.shields.io/github/stars/brg444/shrincs-escrow.svg?style=social) - Arkade Bitcoin donation and prize escrow platform
+- [stratumv2-arkade](https://github.com/ArkLabsHQ/stratumv2-arkade)![stars](https://img.shields.io/github/stars/ArkLabsHQ/stratumv2-arkade.svg?style=social) - Stratum V2 mining with Arkade share accounting and miner-authorized payouts
+- [arkade-lightning-2of2-escrow](https://github.com/satoraHQ/arkade-lightning-2of2-escrow)![stars](https://img.shields.io/github/stars/satoraHQ/arkade-lightning-2of2-escrow.svg?style=social) - Peach-style P2P escrow proof of concept lifted from L1 to Arkade, with Lightning funding
+- [arkade-p2p-lite](https://github.com/Delgado74/arkade-p2p-lite)![stars](https://img.shields.io/github/stars/Delgado74/arkade-p2p-lite.svg?style=social) - Android client for swapping sats for fiat using Arkade escrow and Nostr transport
+- [arkade-p2p-nostr](https://github.com/ArkadeP2P/arkade-p2p-nostr)![stars](https://img.shields.io/github/stars/ArkadeP2P/arkade-p2p-nostr.svg?style=social) - Web client for Arkade P2P: order book, NIP-17 chat, Ark escrow and disputes over Nostr
+- [minervamnt](https://github.com/Z0rlord/minervamnt)![stars](https://img.shields.io/github/stars/Z0rlord/minervamnt.svg?style=social) - Open-source Ark-backed Cashu mint in Rust, with ecash backed by VTXOs
+- [stableark](https://github.com/stableark/stableark)![stars](https://img.shields.io/github/stars/stableark/stableark.svg?style=social) - Self-custodial, dollar-indexed bitcoin balances on Ark-family VTXOs
+- [bark-shield](https://github.com/notnout/bark-shield)![stars](https://img.shields.io/github/stars/notnout/bark-shield.svg?style=social) - End-to-end payment privacy protocol and reference Rust crates for Ark and Lightning
+- [pumpstr](https://github.com/Silexperience210/pumpstr)![stars](https://img.shields.io/github/stars/Silexperience210/pumpstr.svg?style=social) - Live-streaming app on Arkade and Nostr with sats-only, self-custodial payments
+- [Arkade Stealth](https://github.com/cheng-chun-yuan/arkade-try)![stars](https://img.shields.io/github/stars/cheng-chun-yuan/arkade-try.svg?style=social) - Off-chain silent payments for Arkade VTXOs with per-payment unlinkability and an opt-in view key
+- [vtxo-exit-proof](https://github.com/patrickdugan/vtxo-exit-proof)![stars](https://img.shields.io/github/stars/patrickdugan/vtxo-exit-proof.svg?style=social) - STARK proof that a Bark VTXO exit chain is valid Bitcoin, checkable without Ark software
+- [strfry-bark-paid-writes](https://github.com/mvuk/strfry-bark-paid-writes)![stars](https://img.shields.io/github/stars/mvuk/strfry-bark-paid-writes.svg?style=social) - strfry Nostr relay write-policy plugin with metered writes paid over Ark or Lightning via Bark
+- [rgb-arkade](https://github.com/kaleidoswap/rgb-arkade)![stars](https://img.shields.io/github/stars/kaleidoswap/rgb-arkade.svg?style=social) - RGB assets on Arkade: regtest research prototype
+- [splitsats-v2](https://github.com/BitPolito/splitsats-v2)![stars](https://img.shields.io/github/stars/BitPolito/splitsats-v2.svg?style=social) - Multi-protocol expense-sharing mobile app supporting Ark, Spark, Lightning and Nostr
+- [firstsats](https://github.com/satcat21/firstsats)![stars](https://img.shields.io/github/stars/satcat21/firstsats.svg?style=social) - Narrated CLI and web reference wallet for the Arkade TypeScript SDK
 
 
 
 ### Blogs
-- [Ark Labs' blog](https://blog.arklabs.xyz)
-- [Second's blog](https://blog.second.tech/)
+- [Ark Labs' blog](https://arklabs.xyz/insights)
+- [Second's blog](https://second.tech/blog/)
 
 ### Presentations and podcasts
-- [Steven Roose on Ark](https://bitcointv.com/w/iSg88hQLVGKicujZQvvYc6) - BitDev conference at Taipei Tech Summit
+- [Steven Roose on Ark](https://web.archive.org/web/20260210002747/https://bitcointv.com/w/iSg88hQLVGKicujZQvvYc6) - BitDev conference at Taipei Tech Summit
 - [Banking on Ark](https://www.youtube.com/watch?v=ag-z-29ptbI) - Banking on Ark talk by Marco Argentieri with [slides](https://docs.google.com/presentation/d/1HdWag6gMU4nFgB_s9RLmYLfBVERyZFjy3_xzd3hSmbk/edit#slide=id.g26fdbd1c56e_0_50)
 - [SLP482 Burak – Ark: A new L2 protocol for Bitcoin](https://stephanlivera.com/episode/482/) - Burak on Stephan Livera Podcast
 - [Ark announcement at Bitcoin 2023](https://www.youtube.com/watch?v=TRLFYb45q9U) - Burak's Ark announcement at Bitcoin 2023
 - [Bitcoin Takeover Podcast S14 E1: Burak Keceli on Ark & Bitcoin 2nd Layers](https://www.youtube.com/watch?v=iQ7TLBhh9r4) 
-- [The Kevin Rooke Show E109: Burak on Building Ark, Scaling Bitcoin, and Improving Privacy](https://www.stacksats.how/podcasts/e109-burak-on-building-ark-scaling-bitcoin-and-improving-privacy)
+- [The Kevin Rooke Show E109: Burak on Building Ark, Scaling Bitcoin, and Improving Privacy](https://web.archive.org/web/20230605161943/https://www.stacksats.how/podcasts/e109-burak-on-building-ark-scaling-bitcoin-and-improving-privacy)
 - [The ark-hashed podcast, episode 16](https://youtu.be/p3TzBci2CyI)
 - [Updates on Ark development - one year later](https://stephanlivera.com/episode/584/)
 - [Scaling Bitcoin to 2050 w/ Shinobi, Marco Argentieri, Simanta Gautam & Alex Bosworth](https://www.youtube.com/watch?v=IPmjIg7IaR8)
 - [Transforming Bitcoin: Marco Agentieri’s Vision with Ark Labs](https://www.youtube.com/watch?v=GrvsENa9Zm4)
 - [Ark explained in under 14 minutes](https://youtu.be/WvwmLv0SgAc?si=Nc0yo79MD-BJPhAZ)
 - [Ark in 45 seconds](https://pennyops.github.io/explainers/ark/) - Short animated explainer of VTXOs, rounds, expiry/refresh and exits, with sources
+- [Steven Roose: Bark Goes Mainnet (SLP743)](https://www.stephanlivera.com/743) - Stephan Livera Podcast interview on Bark's mainnet launch
 
 ### Communites
 - [Telegram community](https://t.me/ark_bitcoin) - Ark protocol Telegram community
@@ -148,20 +205,28 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 ### History
 
 #### Ark v2 reading
-- [Ark protocol intro](https://docs.arklabs.xyz/ark/) - Intro to the Ark protocol by [Ark Labs](https://arklabs.xyz)
+- [Ark protocol intro](https://docs.arkadeos.com/learn) - Intro to the Ark protocol by [Ark Labs](https://arklabs.xyz)
 - [Ark deep dive](https://web.archive.org/web/20240328181345/https://www.arkpill.me/deep-dive) - Original Ark deep dive by Burak
 - [Introducting Ark v2](https://brqgoo.medium.com/introducing-ark-v2-2e7ab378e87b) - Updated Ark protocol proposal 
-- [Arkade - technical Primer](https://docs.arkadeos.com/primer) 
+- [Arkade - technical Primer](https://docs.arkadeos.com/learn/primer) 
 - [Covenant-less Ark](https://github.com/arkade-os/arkd/releases/tag/v0.2.0)
-- [Unlocking Liquidity Before Shared Output Expiration](https://blog.arklabs.xyz/unlock-liquidity-before-shared-output-expiration/)
-- [First Ark transaction on mainnet](https://blog.second.tech/demoing-the-first-ark-transactions-on-bitcoin-mainnet/)
-- [Introducing Erk and hArk - new Ark variants](https://blog.second.tech/erk-update/)
-- [What's the opportunity cost of Ark liquidity](https://blog.second.tech/survey-of-bitcoin-yield/)
-- [Native Assets on Bitcoin: Introducing Arkade Assets](https://blog.arklabs.xyz/native-assets-on-bitcoin-introducing-arkade-assets/) - Framework for bringing stablecoins and digital assets to Bitcoin via Arkade
-- [Bark's unified mailbox](https://blog.second.tech/unified-mailbox/) - New unified notification system for Bark wallets (Feb 2026)
+- [Unlocking Liquidity Before Shared Output Expiration](https://arklabs.xyz/insights/unlock-liquidity-before-shared-output-expiration)
+- [First Ark transaction on mainnet](https://second.tech/blog/demoing-the-first-ark-transactions-on-bitcoin-mainnet)
+- [Introducing Erk and hArk - new Ark variants](https://second.tech/blog/erk-update)
+- [What's the opportunity cost of Ark liquidity](https://second.tech/blog/survey-of-bitcoin-yield)
+- [Native Assets on Bitcoin: Introducing Arkade Assets](https://arklabs.xyz/insights/native-assets-on-bitcoin-introducing-arkade-assets) - Framework for bringing stablecoins and digital assets to Bitcoin via Arkade
+- [Bark's unified mailbox](https://second.tech/blog/unified-mailbox) - New unified notification system for Bark wallets (Feb 2026)
+- [Ark: Offchain Transaction Batching in Bitcoin (arXiv 2605.20952)](https://arxiv.org/abs/2605.20952) - Academic paper on Ark by Pim Keer, Marco Argentieri and co-authors
+- [Ark: A UTXO-based Transaction Batching Protocol (PDF)](https://assets.arklabs.xyz/ark-protocol.pdf) - Ark Labs / TU Wien protocol paper
+- [Press Start: Arkade Goes Live](https://arklabs.xyz/insights/press-start-arkade-goes-live) - Ark Labs announcement of the Arkade launch
+- [Evolving the Ark protocol using CTV and CSFS (Delving Bitcoin)](https://delvingbitcoin.org/t/evolving-the-ark-protocol-using-ctv-and-csfs/1602) - Covenant-based Ark variants discussion
+- [The Ark case for CTV (Delving Bitcoin)](https://delvingbitcoin.org/t/the-ark-case-for-ctv/1528) - Argument for CTV based on Ark use cases
+- [Ark as a Channel Factory (Delving Bitcoin)](https://delvingbitcoin.org/t/ark-as-a-channel-factory-compressed-liquidity-management-for-improved-payment-feasibility/2179) - Using Ark for compressed Lightning liquidity management
+- [Stateless VTXO Verification (Delving Bitcoin)](https://delvingbitcoin.org/t/stateless-vtxo-verification-decoupling-custody-from-implementation-specific-stacks/2267) - Decoupling VTXO custody from implementation-specific stacks
+- [Improving the Security of lArk OOR Channels with Equivocation Bonds (Delving Bitcoin)](https://delvingbitcoin.org/t/improving-the-security-of-lark-oor-channels-with-equivocation-bonds/2816) - Equivocation bonds for out-of-round VTXO assignment in lArk
 
 #### Ark v1 reading
-- [ARK video from Bitcoin Miami 2023](https://bitcointv.com/w/pVk3bPfKZ7YqDzsNZjz9tf?start=4h9m28s)
+- [ARK video from Bitcoin Miami 2023](https://web.archive.org/web/20250321200138/https://bitcointv.com/w/pVk3bPfKZ7YqDzsNZjz9tf)
 - [ARK presentation from Bitcoin Miami 2023](https://docs.google.com/presentation/d/1xKIJt4CnUCFfxhIwDj_kW0Ecr0NcvN5bZ4SQexGJfmk/edit?usp=sharing)
 - [[bitcoin-dev] Ark: An Alternative Privacy-preserving Second Layer Solution](https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2023-May/021694.html)
 - [Introducing Ark Blog Post](https://burakkeceli.medium.com/introducing-ark-6f87ae45e272)
@@ -169,7 +234,6 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [RubenSomsen's Simplest Ark Explanation](https://gist.github.com/RubenSomsen/a394beb1dea9e47e981216768e007454)
 - [Ark Whiteboard Masterclass with Burak & Robin](https://youtu.be/EocWax43QgQ)
 - [Bitcoin magazine: Introducing Ark](https://bitcoinmagazine.com/technical/how-ark-plans-to-scale-private-bitcoin-payments)
-- [BitGo blog: Will Burak’s Ark Solve Bitcoin Scaling?](https://blog.bitgo.com/will-buraks-ark-solve-bitcoin-scaling-f31e65535c3f)
 - [pippellia's Video Ark Explained - Bitcoin Layer 2 Protocol](https://rumble.com/v3nf9vd-ark-explained-bitcoin-layer-2-protocol.html)
 
 
