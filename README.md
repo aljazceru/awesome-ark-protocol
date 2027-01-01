@@ -37,7 +37,6 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [bark-wallet-plugin](https://github.com/mvuk/bark-wallet-plugin) - Bark (Ark) wallet plugin for mesh-llm that pays and gets paid over Lightning via barkd.
 - [wavelength](https://github.com/lightninglabs/wavelength) - Lightning Labs daemon that boards into Ark, holds VTXOs, and swaps between Ark and Lightning.
 - [arkade-wallet](https://github.com/inscrib3/arkade-wallet) - Non-custodial browser extension and PWA for sending and receiving Bitcoin over Ark.
-- [canoark](https://github.com/Delgado74/canoark) - CanoArk, an Android Arkade wallet built with Expo and the Arkade TypeScript SDK
 - [tender](https://github.com/tajava2006/tender) - Ark wallet focused on usable unilateral exit
 - [caskade](https://github.com/andunieee/caskade) - Arkade wallet with native Cassis integration for desktop and Android
 - [VTXO Wallet](https://github.com/vtxos/wallet) - VTXO's self-custodial wallet for Ark VTXOs
@@ -52,7 +51,6 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [Cypher Box](https://github.com/CypherBoxLLC/Cypher-Box) - Progressive mobile wallet with a Bark-powered Ark vault alongside Lightning accounts and cold storage
 - [Satsigner](https://github.com/satsigner/satsigner) - Mobile Bitcoin signer with Ark accounts via Bark React Native bindings
 - [Ibis Wallet](https://github.com/aeonBTC/IbisWallet) - Android self-custody wallet with Ark VTXO management, boarding and unilateral exits via Bark
-- [Thârk](https://github.com/Praphakan/Thark) - Noah fork for Thailand that pays PromptPay QR merchants in sats over Ark and Lightning
 - [bark-web](https://gitlab.com/ark-bitcoin/bark-web) - Second's web-based GUI for managing Bark wallets
 - [Bark Wallet](https://second.tech/docs/bark-wallet) - Second's reference Bark wallet app for Umbrel, Start9, Docker and the browser
 - [Bark Kitchen Sink (iOS)](https://github.com/crukundo/bark-swift-kitchensink) - SwiftUI sample app exercising Ark wallets, VTXOs and Lightning-over-Ark via the Bark Swift bindings
@@ -146,10 +144,13 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-standing-match](https://github.com/ArkLabsHQ/arkade-standing-match)![stars](https://img.shields.io/github/stars/ArkLabsHQ/arkade-standing-match.svg?style=social) - MatchedSwap contract a matcher fulfills by spending two Arkade offers at once.
 - [arkzap-me](https://github.com/benthecarman/arkzap-me)![stars](https://img.shields.io/github/stars/benthecarman/arkzap-me.svg?style=social) - LNURL-pay server that maps Bark and Arkade addresses to Lightning addresses.
 - [sovereign](https://github.com/brg444/sovereign)![stars](https://img.shields.io/github/stars/brg444/sovereign.svg?style=social) - Non-custodial Bitcoin-collateralized structured options on Arkade.
+- [easy-bitcoin-payments](https://github.com/reya01/easy_bitcoin_payments)![stars](https://img.shields.io/github/stars/reya01/easy_bitcoin_payments.svg?style=social) - Self-hosted WooCommerce checkout that sweeps Ark and Lightning payments to the merchant wallet.
+- [Arket](https://github.com/KamotoNoah/Arket)![stars](https://img.shields.io/github/stars/KamotoNoah/Arket.svg?style=social) - Non-custodial P2P bitcoin market with 2-of-3 Arkade escrow and a Nostr trade client.
+- [BFire](https://github.com/Jestopher-BTC/bfire)![stars](https://img.shields.io/github/stars/Jestopher-BTC/bfire.svg?style=social) - Nostr and Arkade app for in-person trades settled in a 2-of-2 escrow and paid by Lightning.
+- [CanoArk](https://github.com/Delgado74/canoark)![stars](https://img.shields.io/github/stars/Delgado74/canoark.svg?style=social) - Android Arkade wallet on the TypeScript SDK, with assets, bearer vouchers, and signed mainnet builds.
 - [bark-btcpay](https://gitlab.com/ark-bitcoin/bark-btcpay) - BTCPay Server plugin for accepting Lightning and Ark payments through Bark ([docs](https://second.tech/docs/btcpay))
 - [Bark Pay](https://second.tech/docs/bark-pay) - Self-hosted payment processor with a charges API, webhooks and hosted checkout for Lightning, Ark and on-chain
 - [Swaptopia](https://labs.second.tech/swaptopia/) - Self-custodial browser app by Second for swapping between on-chain bitcoin and Lightning ([docs](https://second.tech/docs/swaptopia))
-- [easy_bitcoin_payments](https://github.com/reya01/easy_bitcoin_payments)![stars](https://img.shields.io/github/stars/reya01/easy_bitcoin_payments.svg?style=social) - WooCommerce Bitcoin checkout built on Ark, with no node, channels or liquidity to manage
 - [qpayd](https://github.com/earonesty/qpayd)![stars](https://img.shields.io/github/stars/earonesty/qpayd.svg?style=social) - Small self-hosted Bitcoin and Lightning payment daemon with a barkd backend
 - [ArkAPI](https://arkapi.dev) - Pay-per-call API gateway for agents and developers, funded with bitcoin over Ark ([source](https://github.com/PiHiker/arkapi))
 - [AuthenticDoc](https://authenticdoc.online) - Document signing over Nostr with a Bark-powered Lightning checkout
@@ -163,7 +164,6 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [arkade-lightning-2of2-escrow](https://github.com/satoraHQ/arkade-lightning-2of2-escrow)![stars](https://img.shields.io/github/stars/satoraHQ/arkade-lightning-2of2-escrow.svg?style=social) - Peach-style P2P escrow proof of concept lifted from L1 to Arkade, with Lightning funding
 - [arkade-p2p-lite](https://github.com/Delgado74/arkade-p2p-lite)![stars](https://img.shields.io/github/stars/Delgado74/arkade-p2p-lite.svg?style=social) - Android client for swapping sats for fiat using Arkade escrow and Nostr transport
 - [arkade-p2p-nostr](https://github.com/ArkadeP2P/arkade-p2p-nostr)![stars](https://img.shields.io/github/stars/ArkadeP2P/arkade-p2p-nostr.svg?style=social) - Web client for Arkade P2P: order book, NIP-17 chat, Ark escrow and disputes over Nostr
-- [bfire](https://github.com/Jestopher-BTC/bfire)![stars](https://img.shields.io/github/stars/Jestopher-BTC/bfire.svg?style=social) - Peer-to-peer physical commerce protocol on Nostr and Arkade
 - [minervamnt](https://github.com/Z0rlord/minervamnt)![stars](https://img.shields.io/github/stars/Z0rlord/minervamnt.svg?style=social) - Open-source Ark-backed Cashu mint in Rust, with ecash backed by VTXOs
 - [stableark](https://github.com/stableark/stableark)![stars](https://img.shields.io/github/stars/stableark/stableark.svg?style=social) - Self-custodial, dollar-indexed bitcoin balances on Ark-family VTXOs
 - [bark-shield](https://github.com/notnout/bark-shield)![stars](https://img.shields.io/github/stars/notnout/bark-shield.svg?style=social) - End-to-end payment privacy protocol and reference Rust crates for Ark and Lightning
@@ -174,7 +174,6 @@ This list tracks protocol specs, implementations (Arkade, Second, bark, etc.), w
 - [rgb-arkade](https://github.com/kaleidoswap/rgb-arkade)![stars](https://img.shields.io/github/stars/kaleidoswap/rgb-arkade.svg?style=social) - RGB assets on Arkade: regtest research prototype
 - [splitsats-v2](https://github.com/BitPolito/splitsats-v2)![stars](https://img.shields.io/github/stars/BitPolito/splitsats-v2.svg?style=social) - Multi-protocol expense-sharing mobile app supporting Ark, Spark, Lightning and Nostr
 - [firstsats](https://github.com/satcat21/firstsats)![stars](https://img.shields.io/github/stars/satcat21/firstsats.svg?style=social) - Narrated CLI and web reference wallet for the Arkade TypeScript SDK
-- [saplingos](https://github.com/stutxo/saplingos)![stars](https://img.shields.io/github/stars/stutxo/saplingos.svg?style=social) - Bark fork with Sapio program-controlled Ark wallets and durable on-chain recovery
 
 
 
